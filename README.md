@@ -1,5 +1,5 @@
 # Rex Weiye Deng — website preview
 
-Generated static pages and public assets for the redesigned academic website. Editable source is maintained privately.
+Generated static pages and public assets. Editable source is maintained privately.
 
-GitHub Pages should publish the root of `main`. This preview intentionally has no custom-domain CNAME; rexweiyedeng.org remains attached to the existing website until migration.
+GitHub Pages publishes the root of main. The preview uses the /website2.0/ path and is excluded from search indexing. There is deliberately no CNAME file: the main rexweiyedeng.org site is unchanged.
