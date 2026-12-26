@@ -8,4 +8,4 @@
 
 .resource-unavailable{color:var(--muted);border-color:var(--line);cursor:default;flex-wrap:wrap}.resource-unavailable:hover{background:transparent;color:var(--muted)}.resource-note{font-family:Arial,sans-serif;font-size:.875rem;color:var(--muted);border-left:1px solid var(--line);padding-left:9px;margin-left:2px}.guest-lecture .status{margin-bottom:0}.teaching .paper h3{font-size:1.45rem}
 
-.homepage-quote{width:100%;max-width:520px;margin:30px 0 32px}.homepage-quote img{display:block;width:100%;height:auto;border-radius:3px}.homepage-quote figcaption{margin-top:12px;color:var(--muted);font-size:.9rem;line-height:1.65}.homepage-quote__text{display:block}.homepage-quote cite{display:block;margin-top:5px;font-style:normal}.homepage-quote cite em{font-style:italic}
+.homepage-quote{width:100%;max-width:520px;margin:30px auto 32px}.homepage-quote img{display:block;width:100%;height:auto;border-radius:3px}.homepage-quote figcaption{margin-top:12px;color:var(--muted);font-size:.9rem;line-height:1.65}.homepage-quote__text{display:block}.homepage-quote cite{display:block;margin-top:5px;font-style:normal}.homepage-quote cite em{font-style:italic}
