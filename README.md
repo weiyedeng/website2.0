@@ -1,5 +1,11 @@
-# Rex Weiye Deng — website preview
+# Rex Weiye Deng — academic website
 
-Generated static pages and public assets. Editable source is maintained privately.
+Published website: https://rexweiyedeng.org
 
-GitHub Pages publishes the root of main. The preview uses the /website2.0/ path and is excluded from search indexing. There is deliberately no CNAME file: the main rexweiyedeng.org site is unchanged.
+This repository contains generated HTML and intended public assets. Editable Markdown and build tools are maintained in the separate private source repository.
+
+GitHub Pages publishes the root of `main`. `.nojekyll` serves the prebuilt site, and `CNAME` assigns rexweiyedeng.org. Preserve both files when updating the deployment.
+
+Main page URLs and the existing CV download path are retained. The former /website2.0/ preview paths redirect to their current pages. Existing public images and downloads are retained for compatibility.
+
+Unavailable course syllabi are marked Forthcoming. Their descriptions are available through the Course description controls.
